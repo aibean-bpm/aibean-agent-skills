@@ -1,5 +1,7 @@
 # AiBean 业务开发技能设计
 
+> 当前实现已合并引擎操作能力，统一入口为 `skills/aibean-business-development`；本文记录原业务开发设计，单独的引擎能力与范围参见 [引擎操作设计](aibean-engine-operations-design.md)。
+
 ## 目标
 
 `aibean-business-development` 是一个可由 Codex 或 deepseek-harness 加载的通用 `SKILL.md` 技能。它让智能体在用户明确提供的本地 AiBean 前端与 Biz API 工作区中，快速交付业务 CRUD、查询列表和流程关联表单，而不把流程平台本身重新实现一遍。
