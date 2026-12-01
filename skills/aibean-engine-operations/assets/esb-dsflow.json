@@ -1,0 +1,99 @@
+{
+  "Name": "",
+  "Nodes": [
+    {
+      "Type": "DSListener",
+      "Name": "DSListener",
+      "Schema": {
+        "SystemVariables": {
+          "type": "object",
+          "properties": {
+            "LoginUser": {
+              "type": "object",
+              "properties": {
+                "Account": {
+                  "type": "string"
+                },
+                "DisplayName": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "Paging": {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "integer"
+            },
+            "limit": {
+              "type": "integer"
+            },
+            "sort": {
+              "type": "string"
+            }
+          },
+          "yzext": {
+            "isPaging": true,
+            "__order": [
+              "start",
+              "limit",
+              "sort"
+            ]
+          }
+        },
+        "Parameters": {
+          "type": "object",
+          "properties": {},
+          "yzext": {
+            "isParameters": true,
+            "__order": []
+          }
+        }
+      }
+    },
+    {
+      "Type": "DSResponse",
+      "Name": "DSResponse",
+      "Schema": {
+        "Response": {
+          "type": "object",
+          "properties": {
+            "total": {
+              "type": "integer"
+            },
+            "rows": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {},
+                "yzext": {
+                  "__order": []
+                }
+              },
+              "propertyName": "rows",
+              "yzext": {
+                "__order": []
+              }
+            }
+          },
+          "yzext": {
+            "isPayload": true,
+            "__order": [
+              "total",
+              "rows"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "Variables": {
+    "type": "object",
+    "properties": {},
+    "yzext": {
+      "isVariables": true
+    }
+  }
+}

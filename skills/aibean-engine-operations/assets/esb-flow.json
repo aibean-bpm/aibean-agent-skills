@@ -1,0 +1,61 @@
+{
+  "Name": "",
+  "Nodes": [
+    {
+      "Type": "Listener",
+      "Name": "Listener",
+      "Schema": {
+        "SystemVariables": {
+          "type": "object",
+          "properties": {
+            "LoginUser": {
+              "type": "object",
+              "properties": {
+                "Account": {
+                  "type": "string"
+                },
+                "DisplayName": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "QueryParams": {
+          "type": "object",
+          "properties": {},
+          "yzext": {
+            "isQueryParams": true
+          }
+        },
+        "Payload": {
+          "type": "object",
+          "properties": {},
+          "yzext": {
+            "isPayload": true
+          }
+        }
+      }
+    },
+    {
+      "Type": "Response",
+      "Name": "Response",
+      "Schema": {
+        "Response": {
+          "type": "object",
+          "properties": {},
+          "yzext": {
+            "isPayload": true
+          }
+        }
+      }
+    }
+  ],
+  "Variables": {
+    "type": "object",
+    "properties": {},
+    "yzext": {
+      "isVariables": true
+    }
+  }
+}
