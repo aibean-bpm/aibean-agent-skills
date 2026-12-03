@@ -1,6 +1,6 @@
 ---
 name: aibean-business-development
-description: "开发 AiBean Vue 与 Java 业务页面、表单及 CRUD，并通过引擎 API 管理组织、用户、角色、安全组，创建简单流程和 ESB 定义、查询数据源。"
+description: "开发 AiBean Vue 与 Java 业务页面、表单及 CRUD，并通过引擎 API 管理组织、用户、角色、安全组，创建简单流程、表单服务和 ESB 定义、查询数据源。"
 ---
 
 # AiBean 业务开发与引擎操作
@@ -11,10 +11,11 @@ description: "开发 AiBean Vue 与 Java 业务页面、表单及 CRUD，并通�
 
 - 开发本地页面、业务接口或流程关联表单：遵循下方“业务开发”章节，按需读取相关参考文档。
 - 创建开始 → 发起 → 结束的简单流程：读取 [简单流程](references/engine/process-design.md)。
+- 创建或接入绑定业务表的表单服务：读取 [表单服务](references/engine/form-service.md)。
 - 创建 ESB 数据源、业务输出或统一查询数据源：分别读取 [ESB 数据源](references/engine/esb-datasource.md)、[ESB 业务输出](references/engine/esb-business-flow.md)或[统一数据源查询](references/engine/datasource-query.md)。
 - 管理组织、用户、角色、安全组和资源 ACL：分别读取 [组织](references/engine/organization.md)、[用户与成员](references/engine/users.md)、[角色](references/engine/roles.md)或[安全组与权限](references/engine/security-groups.md)。
 
-在线操作先读 [临时 API 认证](references/authentication.md)及[引擎 API 约定](references/engine/api-conventions.md)。引擎接口优先使用 `/api`，Biz API 使用 `/bapi`，认证逻辑相同。仅支持上述文档中的流程和 ESB 基础场景；流程审批、表单服务、复杂 ESB 编排和外部连接配置尚不在此技能范围内。
+在线操作先读 [临时 API 认证](references/authentication.md)及[引擎 API 约定](references/engine/api-conventions.md)。引擎接口优先使用 `/api`，Biz API 使用 `/bapi`，认证逻辑相同。仅支持上述文档中的流程、表单服务和 ESB 基础场景；流程审批、复杂 ESB 编排和外部连接配置尚不在此技能范围内。
 
 ## 引擎 API 工作方式
 
